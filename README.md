@@ -38,11 +38,10 @@ A simple, menu-driven console-based project developed in C using Data Structures
 
 ## Order Information
 
-Each order contains:
-- Order ID
+Each order contains
 - Customer Name
 - Food Item
-- Quantity
+  
 - Price
 
 **Total Bill = Quantity × Price**
